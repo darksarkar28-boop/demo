@@ -1,0 +1,40 @@
+FastFrames-S ocean-20261219-064135-2651 started 2026-12-19T06:41:35+00:00
+[0.6s] Verified kv_refiner.safetensors b4f36d00effd78a60435526dcc2b1a0e6bbed0f09621ee8ab4019460769a7bbb
+[0.8s] Verified pixel_decoder.safetensors 815682581f6376d2cdacc60568facf1bd979112091e4157fb6c00ae946b89b32
+[5.4s] Verified framewise-2step.pt 8f899a016dffb9539788fac82c6200e43ef6e23b6e61ec6b885bb507a760ce42
+[5.4s] Verified special_tokens_map.json 14855e7052ffbb595057dfd791d293c1c940db2c
+[5.4s] Verified spiece.model e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458
+[5.5s] Verified tokenizer.json 6e197b4d3dbd71da14b4eb255f4fa91c9c1f2068b20a2de2472967ca3d22602b
+[5.5s] Verified tokenizer_config.json 4e1cc1cd85599ce0b47fd0a746af188fe4043ff2
+[5.5s] 1 339 32 MiB
+[5.5s] 2 339 64 MiB
+[5.5s] 3 339 96 MiB
+[5.5s] 4 339 128 MiB
+[5.5s] 5 339 160 MiB
+[5.5s] 8 339 256 MiB
+[5.5s] 16 339 512 MiB
+[5.5s] 24 339 768 MiB
+[5.5s] 32 339 1024 MiB
+[5.5s] 40 339 1280 MiB
+[5.5s] 48 339 1536 MiB
+[5.5s] 56 339 1792 MiB
+[5.5s] 64 339 2048 MiB
+[5.5s] 72 339 2304 MiB
+Traceback (most recent call last):
+  File "/workspace/fastframes/setup/download.py", line 83, in <module>
+    download()
+  File "/workspace/fastframes/setup/download.py", line 66, in download
+    totals[dest]+=future.result().stat().st_size
+                  ^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/fastframes/setup/download.py", line 26, in fetch
+    os.replace(str(part)+".tmp", part)
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/fastframes/checkpoints/Wan2.1-T2V-1.3B/models_t5_umt5-xxl-enc-bf16.pth.002650800128.part.tmp' -> '/workspace/fastframes/checkpoints/Wan2.1-T2V-1.3B/models_t5_umt5-xxl-enc-bf16.pth.002650800128.part'
+FastFrames-S failed, exit 1, run ocean-20261219-064135-2651, 2026-12-19T06:45:09+00:00
