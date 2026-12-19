@@ -1,115 +1,68 @@
-FastFrames-S five-tigers-5s-20261219-114028-10649 started 2026-12-19T11:40:28+00:00
-[0.7s] Verified kv_refiner.safetensors b4f36d00effd78a60435526dcc2b1a0e6bbed0f09621ee8ab4019460769a7bbb
-[1.0s] Verified pixel_decoder.safetensors 815682581f6376d2cdacc60568facf1bd979112091e4157fb6c00ae946b89b32
-[6.5s] Verified framewise-2step.pt 8f899a016dffb9539788fac82c6200e43ef6e23b6e61ec6b885bb507a760ce42
-[6.5s] Verified special_tokens_map.json 14855e7052ffbb595057dfd791d293c1c940db2c
-[6.5s] Verified spiece.model e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458
-[6.6s] Verified tokenizer.json 6e197b4d3dbd71da14b4eb255f4fa91c9c1f2068b20a2de2472967ca3d22602b
-[6.6s] Verified tokenizer_config.json 4e1cc1cd85599ce0b47fd0a746af188fe4043ff2
-[6.6s] 1 339 32 MiB
-[6.6s] 2 339 64 MiB
-[6.6s] 3 339 96 MiB
-[6.6s] 4 339 128 MiB
-[6.6s] 5 339 160 MiB
-[6.6s] 8 339 256 MiB
-[6.6s] 16 339 512 MiB
-[6.6s] 24 339 768 MiB
-[6.6s] 32 339 1024 MiB
-[6.6s] 40 339 1280 MiB
-[6.6s] 48 339 1536 MiB
-[6.6s] 56 339 1792 MiB
-[6.6s] 64 339 2048 MiB
-[6.6s] 72 339 2304 MiB
-[6.6s] 80 339 2560 MiB
-[6.6s] 88 339 2816 MiB
-[6.6s] 96 339 3072 MiB
-[6.6s] 104 339 3328 MiB
-[6.6s] 112 339 3584 MiB
-[6.6s] 120 339 3840 MiB
-[6.6s] 128 339 4096 MiB
-[6.6s] 136 339 4352 MiB
-[6.6s] 144 339 4608 MiB
-[6.6s] 152 339 4864 MiB
-[6.6s] 160 339 5120 MiB
-[6.6s] 168 339 5376 MiB
-[6.6s] 176 339 5632 MiB
-[6.6s] 184 339 5888 MiB
-[6.6s] 192 339 6144 MiB
-[6.6s] 200 339 6400 MiB
-[6.6s] 208 339 6656 MiB
-[6.6s] 216 339 6912 MiB
-[6.6s] 224 339 7168 MiB
-[6.6s] 232 339 7424 MiB
-[6.6s] 240 339 7680 MiB
-[6.6s] 248 339 7936 MiB
-[6.6s] 256 339 8192 MiB
-[6.6s] 264 339 8448 MiB
-[6.6s] 272 339 8704 MiB
-[6.6s] 280 339 8960 MiB
-[6.6s] 288 339 9216 MiB
-[6.6s] 296 339 9472 MiB
-[6.6s] 304 339 9728 MiB
-[6.6s] 312 339 9984 MiB
-[6.6s] 320 339 10240 MiB
-[6.6s] 328 339 10483 MiB
-[6.6s] 336 339 10739 MiB
-[54.8s] Verified models_t5_umt5-xxl-enc-bf16.pth.merging 7cace0da2b446bbbbc57d031ab6cf163a3d59b366da94e5afe36745b746fd81d
-[fastframes be5ccf8] Start FastFrames-S five-tigers-5s-20261219-114028-10649
+FastFrames-S five-tigers-jungle-5s-20261219-131708-13523 started 2026-12-19T13:17:08+00:00
+[1.0s] Verified kv_refiner.safetensors b4f36d00effd78a60435526dcc2b1a0e6bbed0f09621ee8ab4019460769a7bbb
+[1.7s] Verified pixel_decoder.safetensors 815682581f6376d2cdacc60568facf1bd979112091e4157fb6c00ae946b89b32
+[11.1s] Verified framewise-2step.pt 8f899a016dffb9539788fac82c6200e43ef6e23b6e61ec6b885bb507a760ce42
+[11.1s] Verified special_tokens_map.json 14855e7052ffbb595057dfd791d293c1c940db2c
+[11.1s] Verified spiece.model e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458
+[11.1s] Verified tokenizer.json 6e197b4d3dbd71da14b4eb255f4fa91c9c1f2068b20a2de2472967ca3d22602b
+[11.1s] Verified tokenizer_config.json 4e1cc1cd85599ce0b47fd0a746af188fe4043ff2
+[25.7s] Verified models_t5_umt5-xxl-enc-bf16.pth 7cace0da2b446bbbbc57d031ab6cf163a3d59b366da94e5afe36745b746fd81d
+[fastframes 4389bc6] Start FastFrames-S five-tigers-jungle-5s-20261219-131708-13523
  1 file changed, 1 insertion(+), 1 deletion(-)
 From https://github.com/darksarkar28-boop/demo
  * branch            fastframes -> FETCH_HEAD
 Current branch fastframes is up to date.
 To https://github.com/darksarkar28-boop/demo.git
-   18c037c..be5ccf8  HEAD -> fastframes
-[0.0s] FastFrames-S, CPU, 832x480, 81 frames, seed 43
-[6.7s] Loaded Wan umT5-XXL, 153 tokens
-[18.5s] Encoded prompt. Loading the generator, KV refiner and pixel decoder
-[19.2s] All model weights loaded
-[20.7s] Latent 1/21, t=1000.00
-[45.7s] Latent 1/21, t=937.50
-[68.8s] Latent 1/21, t=833.33
-[91.5s] Latent 1/21, t=625.00
-[115.8s] Latent 1/21, t=0.00
-[139.5s] Latent 2/21, t=1000.00
-[166.3s] Latent 2/21, t=833.33
-[204.4s] Latent 3/21, t=1000.00
-[237.5s] Latent 3/21, t=833.33
-[281.2s] Latent 4/21, t=1000.00
-[316.0s] Latent 4/21, t=833.33
-[365.8s] Latent 5/21, t=1000.00
-[412.7s] Latent 5/21, t=833.33
-[464.2s] Latent 6/21, t=1000.00
-[499.5s] Latent 6/21, t=833.33
-[540.1s] Latent 7/21, t=1000.00
-[577.1s] Latent 7/21, t=833.33
-[618.9s] Latent 8/21, t=1000.00
-[660.3s] Latent 8/21, t=833.33
-[707.5s] Latent 9/21, t=1000.00
-[751.1s] Latent 9/21, t=833.33
-[793.6s] Latent 10/21, t=1000.00
-[838.4s] Latent 10/21, t=833.33
-[888.6s] Latent 11/21, t=1000.00
-[936.4s] Latent 11/21, t=833.33
-[991.4s] Latent 12/21, t=1000.00
-[1037.1s] Latent 12/21, t=833.33
-[1087.6s] Latent 13/21, t=1000.00
-[1135.9s] Latent 13/21, t=833.33
-[1192.1s] Latent 14/21, t=1000.00
-[1249.5s] Latent 14/21, t=833.33
-[1305.5s] Latent 15/21, t=1000.00
-[1360.0s] Latent 15/21, t=833.33
-[1414.4s] Latent 16/21, t=1000.00
-[1467.5s] Latent 16/21, t=833.33
-[1524.6s] Latent 17/21, t=1000.00
-[1583.6s] Latent 17/21, t=833.33
-[1643.9s] Latent 18/21, t=1000.00
-[1700.6s] Latent 18/21, t=833.33
-[1757.5s] Latent 19/21, t=1000.00
-[1814.3s] Latent 19/21, t=833.33
-[1871.6s] Latent 20/21, t=1000.00
-[1930.3s] Latent 20/21, t=833.33
-[1992.1s] Latent 21/21, t=1000.00
-[2054.0s] Latent 21/21, t=833.33
-[2119.6s] Decoding RGB frames
-[2142.1s] Encoded video.mp4
-Verified 80 frames at 2026-12-19T12:17:27+00:00
+   3336091..4389bc6  HEAD -> fastframes
+[0.0s] FastFrames-S, CPU, 832x480, 81 frames, seed 127
+[4.7s] Loaded Wan umT5-XXL, 227 tokens
+[18.2s] Encoded prompt. Loading the generator, KV refiner and pixel decoder
+[18.8s] All model weights loaded
+[22.2s] Latent 1/21, t=1000.00
+[44.2s] Latent 1/21, t=937.50
+[65.6s] Latent 1/21, t=833.33
+[86.7s] Latent 1/21, t=625.00
+[109.1s] Latent 1/21, t=0.00
+[130.6s] Latent 2/21, t=1000.00
+[153.7s] Latent 2/21, t=833.33
+[185.3s] Latent 3/21, t=1000.00
+[210.6s] Latent 3/21, t=833.33
+[240.3s] Latent 4/21, t=1000.00
+[267.4s] Latent 4/21, t=833.33
+[300.3s] Latent 5/21, t=1000.00
+[329.0s] Latent 5/21, t=833.33
+[362.2s] Latent 6/21, t=1000.00
+[392.4s] Latent 6/21, t=833.33
+[427.8s] Latent 7/21, t=1000.00
+[459.9s] Latent 7/21, t=833.33
+[497.6s] Latent 8/21, t=1000.00
+[532.0s] Latent 8/21, t=833.33
+[573.3s] Latent 9/21, t=1000.00
+[608.6s] Latent 9/21, t=833.33
+[648.4s] Latent 10/21, t=1000.00
+[687.3s] Latent 10/21, t=833.33
+[732.1s] Latent 11/21, t=1000.00
+[771.9s] Latent 11/21, t=833.33
+[816.4s] Latent 12/21, t=1000.00
+[860.5s] Latent 12/21, t=833.33
+[911.9s] Latent 13/21, t=1000.00
+[957.2s] Latent 13/21, t=833.33
+[1005.8s] Latent 14/21, t=1000.00
+[1052.7s] Latent 14/21, t=833.33
+[1111.0s] Latent 15/21, t=1000.00
+[1162.4s] Latent 15/21, t=833.33
+[1218.2s] Latent 16/21, t=1000.00
+[1268.9s] Latent 16/21, t=833.33
+[1320.7s] Latent 17/21, t=1000.00
+[1372.8s] Latent 17/21, t=833.33
+[1428.2s] Latent 18/21, t=1000.00
+[1482.0s] Latent 18/21, t=833.33
+[1544.6s] Latent 19/21, t=1000.00
+[1600.8s] Latent 19/21, t=833.33
+[1662.0s] Latent 20/21, t=1000.00
+[1719.2s] Latent 20/21, t=833.33
+[1784.6s] Latent 21/21, t=1000.00
+[1847.1s] Latent 21/21, t=833.33
+[1915.0s] Decoding RGB frames
+[1937.7s] Encoded video.mp4
+Verified 80 frames at 2026-12-19T13:50:11+00:00
